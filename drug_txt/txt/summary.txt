@@ -1,0 +1,11 @@
+                  yes   no   rate
+drugbank   6647  2665    3982   0.401
+biosnap    4319   1792   2527   0.414
+bindingdb   13828        13188
+
+description indication pharmacodynamics mechanism-of-action protein-binding metabolism 
+
+
+indication pharmacodynamics mechanism-of-action  
+drugbank 33%
+biosnap  36%
